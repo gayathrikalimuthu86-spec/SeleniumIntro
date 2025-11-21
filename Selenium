@@ -1,0 +1,43 @@
+1. Explain the working principle of Selenium.
+      Selenium works on the principle of automating browsers by interacting with web elements just like a real user. It follows a 
+client–server architecture where Selenium scripts (client) communicate with browser drivers (server) to perform actions.
+How Selenium Works (Step-by-Step):
+1. Selenium Script Sends Commands
+You write your automation script using languages like:
+-->Java
+-->Python
+-->c#
+2. Selenium Client Library Converts Commands to JSON
+The Selenium client library converts each command into a JSON Wire Protocol (earlier) or W3C WebDriver Protocol request.
+3. Request Sent to Browser Driver
+-->Each browser has its own driver:
+-->Chrome,Firefox,Edge
+4. Browser Driver Acts as a Server
+The driver receives the command and interprets it
+sends it internally to the browser using native browser automation APIs
+It acts as a bridge between Selenium script and the browser.
+5. Browser Executes the Command
+==>The browser performs the requested operation:
+clicking a button,entering text,opening a URL,extracting text
+6. Response Returned Back
+Once the browser finishes the action:
+a response (success or error message) is sent back from the driver
+the Selenium script receives it and continues with the next step.
+
+2. . What is the use of Maven? Explain with examples
+     Maven is a build automation and project management tool used mainly in Java-based projects.
+     It helps developers build, compile, test, package, and manage dependencies easily.
+
+Example:
+You need Selenium in your project.
+Instead of manually downloading the Selenium JAR files, you just add this in pom.xml:
+<dependency>
+    <groupId>org.seleniumhq.selenium</groupId>
+    <artifactId>selenium-java</artifactId>
+    <version>4.20.0</version>
+</dependency>
+Maven downloads everything automatically.
+
+3.
+
+
