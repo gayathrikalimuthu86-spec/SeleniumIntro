@@ -38,6 +38,45 @@ Instead of manually downloading the Selenium JAR files, you just add this in pom
 </dependency>
 Maven downloads everything automatically.
 
-3.
+3. Explain the difference between Java Project and Maven Project
+==> Java Project:
+A Java Project is a basic project structure where:
+-->You manually create folders (src, packages, etc.)
+-->You manually add external JAR files to the build path
+-->No automatic dependency management
+-->Build, compile, and run configurations are done manually
+==>Maven Project
+A Maven Project uses Apache Maven, a build automation and dependency management tool.
+Key features:
+-->Uses a file called pom.xml to manage:
+-->Dependencies (JARs)
+-->Plugins
+-->Project version
+-->Build settings
+-->Automatically downloads required libraries from the internet
+-->Automatically handles version updates
+-->Follows a standard folder structure
 
+4. What is the use of pom.xml in Maven?
+      A Java project is created manually, and all libraries must be added manually. A Maven project
+uses a pom.xml file for automatic dependency management and follows a standard structure. Maven simplifies building, 
+updating, and managing large applications.
+      pom.xml is the main file in a Maven project used to manage dependencies, plugins, 
+and build settings. It tells Maven what libraries to download, how to build the project, and stores basic project information.
 
+1. Dependency Management:
+You can add all required libraries/JAR files in the project through pom.xml.
+2. Project Configuration
+Group ID & Artifact ID
+These details uniquely identify your project.
+3. Build Management
+Maven uses plugins for this work, which are also added in pom.xml.
+4. Plugin Management
+You can add plugins for:
+TestNG
+Surefire (unit testing)
+Compiler plugin
+Cucumber
+Reporting
+5. Centralized Project Control
+Everything about the project (dependencies, plugins, versions, build info) is managed in one place.
